@@ -1,0 +1,46 @@
+form {
+    max-width: 600px;
+    margin: 0 auto 3rem auto;
+    background-color: #3e2f26;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(231, 111, 81, 0.5);
+}
+
+.form-label {
+    color: #f2d398;
+    font-weight: 600;
+}
+
+.form-control {
+    background-color: #503828;
+    border: 1px solid #e76f51;
+    color: #f2d398;
+    border-radius: 6px;
+    transition: border-color 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #e88a59;
+    box-shadow: 0 0 8px #e76f51;
+    background-color: #634933;
+    color: #f2d398;
+}
+
+textarea.form-control {
+    resize: vertical;
+}
+
+button.btn-primary {
+    background-color: #e76f51;
+    border: none;
+    padding: 0.6rem 1.5rem;
+    font-weight: 700;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+button.btn-primary:hover {
+    background-color: #cf5e3e;
+    box-shadow: 0 4px 12px rgba(231, 111, 81, 0.7);
+}

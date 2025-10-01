@@ -1,0 +1,97 @@
+
+.bac1{
+    text-align: center;
+    padding: 4rem;
+    background: url(../img/bac2h.jpg);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    color: #fff9f1;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.7);
+}
+header h1 {
+    color: #ffffff; 
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 3rem;
+    text-shadow: 2px 2px 5px #000;
+}
+
+section h4 {
+    color: #7B4F24;
+    border-bottom: 2px solid #E1A159;
+    padding-bottom: 0.3rem;
+    font-weight: 600;
+}
+.tendencia {
+    display: inline-block;
+    width: 250px;
+    vertical-align: top;
+    text-align: center;
+    background-color: #FFF8E7;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(123, 79, 36, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.tendencia:hover {
+    transform: scale(1.05);
+}
+
+.tendencia img {
+    width: 150px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 0.5rem;
+}
+
+.tendencia p {
+    color: #4B2E0F;
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+#t-2 {
+    font-style: italic;
+    color: #A89F91; 
+    font-size: 0.8rem;
+}
+.boton{
+    background-color: #7B4F24;
+    color: #FFF8E7;
+    border: none;
+    padding: 15px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+}
+.boton:hover{
+    background-color: #E1A159;
+    color: #4B2E0F;
+}
+
+
+.carousel-item img{
+    width: 100%; 
+    max-height: 300px;
+    object-fit: cover; 
+    margin: 20px 0;
+    display: flex;
+    flex-direction: column;
+}
+.ads .carousel-inner {
+    height: 100%;
+}
+
+.ads .carousel-item img {
+    height: 100%;
+    object-fit: cover;
+}
+.ads h4{
+    font-size: small;
+    font-style: italic;
+    color: white;
+}

@@ -1,0 +1,64 @@
+.contenido {
+    display: grid;
+    grid-auto-flow: row;
+    justify-items: center;
+    gap: 15px;
+    margin: 0 auto 2 auto; 
+    background-color: rgba(197, 177, 177, 0.692);
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(255, 255, 255, 0.5);
+}
+
+.accordion-item {
+    border: 1px solid #e76f51;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 8px rgba(231, 111, 81, 0.3);
+    overflow: hidden;
+    background-color: #33251a; 
+    color: #f2d398; 
+}
+
+.accordion-button {
+    background-color: #503828;
+    color: #f2d398;
+    font-weight: 700;
+    font-size: 1.1rem;
+    border-radius: 0;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #e76f51;
+    color: white;
+    box-shadow: none;
+}
+
+.accordion-button:hover {
+    background-color: #cf5e3e;
+    color: white;
+}
+
+.accordion-body {
+    background-color: #3e2f26;
+    color: #f2d398;
+    font-size: 1rem;
+    line-height: 1.5;
+    padding: 1rem 1.5rem;
+}
+.accordion-body img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.4);
+    display: block;
+}
+.accordion .accordion-item .accordion-header{
+    background-color: #e76f51;
+    color: black;
+}
